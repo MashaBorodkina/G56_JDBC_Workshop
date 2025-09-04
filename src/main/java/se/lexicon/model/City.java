@@ -72,6 +72,7 @@ public class City {
                 ", name="+name+
                 ", code of country="+countryCode+
                 ", district="+district+
-                ", population="+population;
+                ", population="+population+
+                "}";
     }
 }
